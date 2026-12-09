@@ -1,4 +1,4 @@
-"""Companion code for the article "Why Does Every Gold Table Clean the Same Rows?"."""
+"""Centralize duplicated Gold cleanup rules in Silver, run on local Delta tables."""
 
 from __future__ import annotations
 

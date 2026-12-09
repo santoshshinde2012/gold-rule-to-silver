@@ -2,7 +2,7 @@
 
 **Move duplicated order cleanup logic from Gold reports into one shared Silver rule, and explain every changed answer on a pinned Delta Lake version.**
 
-Companion implementation for **Why Does Every Gold Table Clean the Same Rows?** This project demonstrates a controlled migration: resolve source changes once, preserve each report's business filters, and compare results order by order before moving readers.
+This project demonstrates a controlled migration: resolve source changes once, preserve each report's business filters, and compare results order by order before moving readers.
 
 The example uses synthetic data and real local Delta tables through `deltalake` (delta-rs). It runs with Python and pandas; Spark and a Databricks workspace are not required.
 
