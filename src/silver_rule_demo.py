@@ -34,7 +34,7 @@ def run(root: Path, seed_file: Path = SEED_FILE) -> dict[str, Any]:
 
 
 def report(out: dict[str, Any]) -> list[str]:
-    """The lines the article quotes, in order."""
+    """The lines the demo prints, in order."""
     lines = [
         f"deltalake {out['deltalake']} on local disk; not a Databricks runtime",
         f"1. Before. Order 2: {out['order_2_before']}. Order 4: {out['order_4_before']}",
